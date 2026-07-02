@@ -1,0 +1,26 @@
+{
+  "n_predios": 10145,
+  "distribucion": {
+    "AMARILLO": 7232,
+    "VERDE": 2090,
+    "ROJO": 823
+  },
+  "IRR_min": 0.182,
+  "IRR_mediana": 0.469,
+  "IRR_max": 0.899,
+  "pesos_IRR": {
+    "f1_intensidad_ocupacion": 0.23,
+    "f2_ciudadano_upz": 0.18,
+    "f3_estado_temprano": 0.2,
+    "f4_lote_grande": 0.13,
+    "f5_ausencia_legalizacion": 0.06,
+    "f6_polo_atraccion": 0.09,
+    "f7_presion_estrato_renorm": 0.07,
+    "f8_dist_vial": 0.04
+  },
+  "por_localidad": {
+    "CIUDAD BOLIVAR": 7218,
+    "SAN CRISTOBAL": 2154,
+    "USME": 773
+  }
+}

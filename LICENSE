@@ -1,0 +1,25 @@
+MIT License
+
+Copyright (c) 2026 Equipo GAB — Caja de la Vivienda Popular (CVP)
+Dirección de Reasentamientos · Reto de Datos Abiertos Bogotá 2026
+
+Se concede permiso, de forma gratuita, a cualquier persona que obtenga una copia
+de este software y los archivos de documentación asociados (el "Software"), para
+utilizar el Software sin restricción, incluyendo sin limitación los derechos de
+uso, copia, modificación, fusión, publicación, distribución, sublicencia y/o venta
+de copias del Software, sujeto a las siguientes condiciones:
+
+El aviso de copyright anterior y este aviso de permiso se incluirán en todas las
+copias o partes sustanciales del Software.
+
+EL SOFTWARE SE PROPORCIONA "TAL CUAL", SIN GARANTÍA DE NINGÚN TIPO, EXPRESA O
+IMPLÍCITA. EN NINGÚN CASO LOS AUTORES O TITULARES DEL COPYRIGHT SERÁN RESPONSABLES
+DE NINGUNA RECLAMACIÓN, DAÑO U OTRA RESPONSABILIDAD QUE SURJA DE O EN CONEXIÓN CON
+EL SOFTWARE O EL USO U OTROS TRATOS EN EL SOFTWARE.
+
+---
+
+NOTA SOBRE LOS DATOS: Los conjuntos de datos incluidos en data/raw/ provienen del
+portal de Datos Abiertos de Bogotá (https://datosabiertos.bogota.gov.co) y están
+sujetos a la política de datos abiertos del Distrito Capital de Bogotá. La
+atribución corresponde a cada entidad productora indicada en la documentación.

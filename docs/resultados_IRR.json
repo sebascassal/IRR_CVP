@@ -1,0 +1,125 @@
+{
+  "proyecto": "Sistema de Alerta Temprana de Reocupación de Predios (IRR)",
+  "equipo": "Equipo GAB - Caja de la Vivienda Popular",
+  "reto": "Reto de Datos Abiertos Bogotá 2026",
+  "fecha": "2026-07",
+  "geoprocesos": {
+    "localidad": {
+      "descripcion": "Asignación de localidad a cada predio por cruce espacial con loca.gpkg (IDECA)",
+      "cobertura_pct": 100.0,
+      "cruce_directo": 19517,
+      "vecino_mas_cercano": 3
+    },
+    "upl": {
+      "descripcion": "Asignación de UPL (Unidad de Planeamiento Local) a cada predio por cruce espacial con unidadplaneamientolocal.gpkg (IDECA/SDP). Capa de granularidad territorial, vigente desde Decreto 555/2021, reemplaza a las antiguas UPZ.",
+      "cobertura_pct": 100.0,
+      "cruce_directo": 19517,
+      "vecino_mas_cercano": 3,
+      "n_upl_total_bogota": 33,
+      "n_upl_en_piloto": 8,
+      "nota": "Se evaluó preservar granularidad UPZ mediante tabla de correspondencia UPZ-UPL-Localidad, pero la fuente no estuvo disponible en formato reutilizable. Se usa UPL como única capa de granularidad."
+    }
+  },
+  "universo": {
+    "total_cvp": 19520,
+    "elegibles_estado_2_4": 12377,
+    "piloto_3_localidades": 10145,
+    "localidades": [
+      "San Cristóbal",
+      "Usme",
+      "Ciudad Bolívar"
+    ]
+  },
+  "pesos_IRR": {
+    "F1": 0.23,
+    "F2": 0.18,
+    "F3": 0.2,
+    "F4": 0.13,
+    "F5": 0.06,
+    "F6": 0.09,
+    "F7": 0.07,
+    "F8": 0.04
+  },
+  "factores": {
+    "F1": "Intensidad de ocupación informal (SDP)",
+    "F2": "Señal ciudadana de invasión, agregada por localidad (NUSE 123 + PQRSD)",
+    "F3": "Fase administrativa temprana - Adquisición IDIGER (CVP)",
+    "F4": "Tamaño del lote mayor a la mediana (geometría)",
+    "F5": "Ausencia de barrios legalizados circundantes (SDP/IDECA)",
+    "F6": "Polo de atracción por barrio en formalización (SDHT)",
+    "F7": "Presión de demanda estrato 1-2 renormalizado (UAECD)",
+    "F8": "Distancia a la malla vial (SDP/IDU)"
+  },
+  "umbrales": {
+    "ROJO": ">0.65",
+    "AMARILLO": "0.35-0.65",
+    "VERDE": "<=0.35"
+  },
+  "resultados": {
+    "distribucion": {
+      "ROJO": 823,
+      "AMARILLO": 7232,
+      "VERDE": 2090
+    },
+    "IRR_min": 0.182,
+    "IRR_mediana": 0.469,
+    "IRR_max": 0.899,
+    "rojo_por_localidad": {
+      "CIUDAD BOLIVAR": 760,
+      "SAN CRISTOBAL": 46,
+      "USME": 17
+    },
+    "rojo_por_upl": {
+      "UPL03 ARBORIZADORA": 567,
+      "UPL04 LUCERO": 117,
+      "UPL02 CUENCA DEL TUNJUELO": 76,
+      "UPL21 SAN CRISTOBAL": 39,
+      "UPL20 RAFAEL URIBE": 16,
+      "UPL05 USME - ENTRENUBES": 5,
+      "UPL06 CERROS ORIENTALES": 3
+    },
+    "tasa_rojo_por_upl_pct": {
+      "UPL02 CUENCA DEL TUNJUELO": 36.7,
+      "UPL03 ARBORIZADORA": 13.2,
+      "UPL04 LUCERO": 4.3,
+      "UPL21 SAN CRISTOBAL": 3.1,
+      "UPL20 RAFAEL URIBE": 2.2,
+      "UPL05 USME - ENTRENUBES": 1.0,
+      "UPL06 CERROS ORIENTALES": 0.7,
+      "UPL19 TUNJUELITO": 0.0
+    }
+  },
+  "validacion_estadistica": {
+    "PCA": {
+      "eigenvalores": [
+        2.132,
+        1.734,
+        1.141,
+        0.924,
+        0.721,
+        0.666,
+        0.436,
+        0.247
+      ],
+      "varianza_explicada_pct": [
+        26.7,
+        21.7,
+        14.3,
+        11.6,
+        9.0,
+        8.3,
+        5.4,
+        3.1
+      ],
+      "varianza_acumulada_3CP_pct": 62.6,
+      "componentes_kaiser": 3
+    },
+    "regresion_logistica_auc": 0.9999,
+    "random_forest_auc": 0.9998,
+    "nota": "AUC alto es esperado: el umbral 0.65 fue definido por diseño, no inferido. La validación externa real requiere datos históricos de reocupación."
+  },
+  "sistemas_referencia": {
+    "almacenamiento": "EPSG:4326 (WGS84)",
+    "calculos_metricos": "EPSG:3116 (MAGNA-SIRGAS Bogotá)"
+  }
+}

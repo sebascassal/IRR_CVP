@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+title: >-
+  Sistema de Alerta Temprana de Reocupación de Predios (IRR)
+message: >-
+  Si utiliza este trabajo, por favor cítelo usando los
+  metadatos de este archivo.
+type: software
+authors:
+  - name: "Equipo GAB — Caja de la Vivienda Popular"
+    city: Bogotá
+    country: CO
+repository-code: "https://github.com/<usuario>/IRR-alerta-reocupacion"
+abstract: >-
+  Modelo de priorización territorial que estima el riesgo de reocupación ilegal
+  de predios recuperados por reasentamiento en zonas de Alto Riesgo No Mitigable
+  en Bogotá. Incluye geoproceso de asignación de localidad y validación
+  estadística con PCA, Regresión Logística y Random Forest.
+keywords:
+  - reasentamiento
+  - reocupación
+  - análisis territorial
+  - datos abiertos
+  - Bogotá
+  - índice de riesgo
+  - geoproceso
+license: MIT
+date-released: "2026-07-01"
+version: "1.0.0"
